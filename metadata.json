@@ -1,0 +1,6 @@
+{
+  "name": "SmartPark",
+  "description": "AI-powered smart car parking booking platform with interactive slot reservations, facility discovery, demo payment checkout, user and admin dashboards, and Gemini AI parking assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
